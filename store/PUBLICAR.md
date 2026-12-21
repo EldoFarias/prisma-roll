@@ -9,14 +9,14 @@ Roteiro do Play Console com as respostas que valem para este app. Tudo que é te
 | AAB assinado (release, IDs reais do AdMob) | GitHub Actions → *Build Android* → artefato `PrismaRoll-release-aab` (`gh workflow run android.yml`) |
 | Ícone 512x512 | `store/icon-512.png` |
 | Gráfico de destaque 1024x500 | `store/feature-graphic-1024x500.png` |
-| Capturas de tela | O Eldo tira no celular (mín. 2, ideal 5–8): jogo com a bola em fogo, torre chefe, Queda livre, loja, mapa, roleta. Legendas sugeridas em `store/listings.py` (`captions`) |
+| Capturas de tela | O Eldo tira no celular (mín. 2, ideal 5–8): bola no turbo, desvio de obstáculos, salto sobre um vão, pista chefe, modo Sem fim, loja, roleta. Legendas sugeridas em `store/listings.py` (`captions`) |
 | Nome, descrição curta e completa (8 idiomas) | `store/listings/<idioma>/` |
-| Política de privacidade | https://eldofarias.github.io/prisma-tower/privacy.html |
+| Política de privacidade | https://eldofarias.github.io/prisma-roll/privacy.html |
 | app-ads.txt | https://eldofarias.github.io/app-ads.txt |
 | Chave de upload | Gerar no PC (passo 0 abaixo) e guardar em `Desktop/eldo/PrismaRoll-Keystore` |
 
 **Política de privacidade:** o arquivo está em `docs/privacy.html`. Para ela ficar no ar, ative uma vez:
-GitHub → repositório **prisma-tower** → *Settings → Pages* → *Source: Deploy from a branch* → Branch **main**, pasta **/docs** → Save.
+GitHub → repositório **prisma-roll** → *Settings → Pages* → *Source: Deploy from a branch* → Branch **main**, pasta **/docs** → Save.
 Em 1–2 minutos o link acima abre.
 
 ## 0. Antes de tudo (no PC)
@@ -26,7 +26,7 @@ Em 1–2 minutos o link acima abre.
 keytool -genkeypair -v -keystore upload.jks -alias upload -keyalg RSA -keysize 2048 -validity 10000
 base64 -w0 upload.jks > upload.jks.b64     # no Windows: certutil -encode upload.jks upload.jks.b64
 ```
-GitHub → prisma-tower → *Settings → Secrets and variables → Actions* → criar:
+GitHub → prisma-roll → *Settings → Secrets and variables → Actions* → criar:
 `KEYSTORE_BASE64` (conteúdo do .b64), `KEYSTORE_PASSWORD`, `KEY_ALIAS` (= upload), `KEY_PASSWORD`.
 
 **AdMob:** Apps → Adicionar app → Android → "Ainda não está publicado" → nome **Prisma Roll**.
@@ -81,7 +81,7 @@ Play Console → **Criar app**
   - **Informações e desempenho do app → Registros de falhas e Diagnóstico**: Análise
   - **Identificadores do dispositivo ou outros → ID do dispositivo/ID de publicidade**: Publicidade ou marketing, Análise, Prevenção de fraudes
   - Dados processados de forma temporária? **Não**
-- URL da política de privacidade: https://eldofarias.github.io/prisma-tower/privacy.html
+- URL da política de privacidade: https://eldofarias.github.io/prisma-roll/privacy.html
 
 ## 3. Presença na loja
 
@@ -118,8 +118,8 @@ O `versionCode` é o número do build no GitHub, então cada novo envio precisa 
 
 Notas da versão sugeridas (pt-BR):
 ```
-Primeira versão do Prisma Roll! Gire a torre, quebre anéis pegando fogo, vença torres chefe, desça na
-Queda livre e colecione 13 torres, 23 bolas e 7 rastros. Desafio diário, roleta, missões e conquistas.
+Primeira versão do Prisma Roll! Guie a bola por pistas no céu, desvie de obstáculos, salte vãos, vença
+pistas chefe e colecione 13 temas de pista, 23 bolas e 7 rastros. Desafio diário, roleta, missões e conquistas.
 ```
 
 ## 7. Depois de publicar

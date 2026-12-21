@@ -29,14 +29,14 @@ L["pt-BR"] = dict(
 • Moedas pelo caminho
 
 ★ MODO SEM FIM
-• Uma pista que nunca acaba: até onde você consegue rolar?
+• Mais de 4.000 metros de pista: até onde você consegue rolar?
 • Bata o seu recorde a cada partida
 
 ★ TODO DIA TEM NOVIDADE
 • Desafio diário igual para todos
 • Roleta da sorte diária
 • Três missões por dia e baú de 7 dias
-• Mais de 20 conquistas com recompensas
+• 20 conquistas com recompensas
 
 ★ VISUAL PREMIUM
 • 13 temas de pista com cenários próprios: cidade neon, oceano, vulcão, espaço, deserto, castelo e mais
@@ -68,14 +68,14 @@ L["en-US"] = dict(
 • Coins along the way
 
 ★ ENDLESS MODE
-• A track that never ends: how far can you roll?
+• Over 4,000 metres of track: how far can you roll?
 • Beat your best every run
 
 ★ SOMETHING NEW EVERY DAY
 • Daily challenge, the same for everyone
 • Daily lucky wheel
 • Three missions a day and a 7-day chest
-• 20+ achievements with rewards
+• 20 achievements with rewards
 
 ★ PREMIUM LOOK
 • 13 track themes with their own worlds: neon city, ocean, volcano, space, desert, castle and more
@@ -107,14 +107,14 @@ L["es-ES"] = dict(
 • Monedas por el camino
 
 ★ MODO SIN FIN
-• Una pista que nunca termina: ¿hasta dónde puedes rodar?
+• Más de 4000 metros de pista: ¿hasta dónde puedes rodar?
 • Supera tu récord en cada partida
 
 ★ NOVEDADES CADA DÍA
 • Desafío diario igual para todos
 • Ruleta de la suerte diaria
 • Tres misiones al día y cofre de 7 días
-• Más de 20 logros con recompensas
+• 20 logros con recompensas
 
 ★ ASPECTO PREMIUM
 • 13 temas de pista con mundos propios: ciudad neón, océano, volcán, espacio, desierto, castillo y más
@@ -146,14 +146,14 @@ L["fr-FR"] = dict(
 • Des pièces sur le chemin
 
 ★ MODE SANS FIN
-• Une piste qui ne finit jamais : jusqu'où peux-tu rouler ?
+• Plus de 4 000 mètres de piste : jusqu'où peux-tu rouler ?
 • Bats ton record à chaque partie
 
 ★ DU NOUVEAU CHAQUE JOUR
 • Défi du jour, le même pour tous
 • Roue de la chance quotidienne
 • Trois missions par jour et coffre de 7 jours
-• Plus de 20 succès avec récompenses
+• 20 succès avec récompenses
 
 ★ UN LOOK PREMIUM
 • 13 thèmes de piste avec leurs mondes : ville néon, océan, volcan, espace, désert, château et plus
@@ -185,14 +185,14 @@ L["de-DE"] = dict(
 • Münzen auf dem Weg
 
 ★ ENDLOS-MODUS
-• Eine Strecke ohne Ende: wie weit rollst du?
+• Über 4.000 Meter Strecke: wie weit rollst du?
 • Schlag deinen Rekord in jeder Runde
 
 ★ JEDEN TAG ETWAS NEUES
 • Tägliche Challenge, für alle gleich
 • Tägliches Glücksrad
 • Drei Missionen pro Tag und eine 7-Tage-Truhe
-• Über 20 Erfolge mit Belohnungen
+• 20 Erfolge mit Belohnungen
 
 ★ PREMIUM-LOOK
 • 13 Strecken-Themen mit eigenen Welten: Neonstadt, Ozean, Vulkan, Weltall, Wüste, Burg und mehr
@@ -224,14 +224,14 @@ L["tr-TR"] = dict(
 • Yol boyunca altınlar
 
 ★ SONSUZ MOD
-• Hiç bitmeyen bir pist: ne kadar uzağa yuvarlanabilirsin?
+• 4.000 metreden uzun bir pist: ne kadar uzağa yuvarlanabilirsin?
 • Her oyunda rekorunu kır
 
 ★ HER GÜN YENİLİK
 • Herkes için aynı günlük görev
 • Günlük şans çarkı
 • Günde üç görev ve 7 günlük sandık
-• Ödüllü 20'den fazla başarım
+• Ödüllü 20 başarım
 
 ★ PREMIUM GÖRÜNÜM
 • Kendi dünyası olan 13 pist teması: neon şehir, okyanus, volkan, uzay, çöl, kale ve daha fazlası
@@ -263,14 +263,14 @@ L["id"] = dict(
 • Koin di sepanjang jalan
 
 ★ MODE TANPA AKHIR
-• Lintasan yang tak pernah habis: seberapa jauh kamu bisa menggelinding?
+• Lintasan lebih dari 4.000 meter: seberapa jauh kamu bisa menggelinding?
 • Pecahkan rekormu di setiap permainan
 
 ★ ADA YANG BARU SETIAP HARI
 • Tantangan harian yang sama untuk semua
 • Roda keberuntungan harian
 • Tiga misi sehari dan peti 7 hari
-• Lebih dari 20 pencapaian berhadiah
+• 20 pencapaian berhadiah
 
 ★ TAMPILAN PREMIUM
 • 13 tema lintasan dengan dunia sendiri: kota neon, samudra, gunung api, luar angkasa, gurun, kastil, dan lainnya
@@ -302,14 +302,14 @@ L["hi-IN"] = dict(
 • रास्ते में सिक्के
 
 ★ अंतहीन मोड
-• कभी न ख़त्म होने वाला ट्रैक: आप कितनी दूर लुढ़क सकते हैं?
+• 4,000 मीटर से लंबा ट्रैक: आप कितनी दूर लुढ़क सकते हैं?
 • हर बार अपना रिकॉर्ड तोड़ें
 
 ★ हर दिन कुछ नया
 • सबके लिए एक जैसी दैनिक चुनौती
 • रोज़ किस्मत का पहिया
 • रोज़ तीन मिशन और 7 दिन का खज़ाना
-• इनाम वाली 20 से ज़्यादा उपलब्धियाँ
+• इनाम वाली 20 उपलब्धियाँ
 
 ★ प्रीमियम लुक
 • अपनी-अपनी दुनिया वाले 13 ट्रैक थीम: नियॉन शहर, समुद्र, ज्वालामुखी, अंतरिक्ष, रेगिस्तान, महल और भी
