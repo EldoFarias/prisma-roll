@@ -1,34 +1,60 @@
 # Prisma Roll
 
-Jogo casual 3D para Android no estilo "Helix": gire a torre arrastando o dedo e faça a bola quicar
-anel por anel até o fundo, sem tocar nas partes vermelhas. Kotlin + Jetpack Compose + OpenGL ES 3.0
-(sem engine), monetizado só com AdMob, publicado só na Play Store.
+![Prisma Roll: bola rolando por uma pista neon no céu](store/feature-graphic-1024x500.png)
+
+Jogo casual 3D para Android. A bola rola sozinha por uma pista flutuando no céu: deslize o dedo para os lados,
+desvie dos obstáculos, salte os vãos e chegue à linha de chegada sem cair.
+
+Kotlin + Jetpack Compose + OpenGL ES 3.0, sem engine. Monetizado só com AdMob. Android 7.0 ou superior.
+
+**[Baixar o APK de teste](https://github.com/EldoFarias/prisma-roll/releases/download/teste/PrismaRoll-teste.apk)**
+(usa anúncios de teste do Google)
 
 ## O que tem
 
-- Fases infinitas e determinísticas pelo número; cada fase só é aceita se um robô na velocidade de
-  um dedo humano consegue terminar (`TowerLevels` + `TowerBot`).
-- Modo fogo: 3 anéis atravessados seguidos → a bola quebra o próximo anel, até os perigosos.
-- Anéis que giram e balançam a partir da fase 12; meta dourada no fim.
-- 10 torres (neon, oceano, doces, vulcão, galáxia, ouro, gelo, selva, sakura, cyber) e 13 bolas
-  (pérola, rubi, safira, praia, bala, ouro, cromo, neon, arco-íris, disco, planeta, bola 8, lava),
-  com padrões feitos no shader e prévia 3D ao vivo na loja.
-- Partículas, respingos de tinta, rastro, amassar-e-esticar da bola, anéis voando ao quebrar, MSAA 4×.
-- Desafio diário, baú de 7 dias, missões diárias, recordes, sequência de vitórias.
-- Anúncios: banner adaptativo, intersticial entre fases (nunca nas 4 primeiras vitórias), premiado
-  para continuar e para triplicar moedas; consentimento UMP (GDPR/LGPD).
-- 8 idiomas: en, pt, es, fr, de, tr, id, hi.
+- **Fases infinitas e sempre possíveis.** Cada fase é gerada a partir do número dela, em volta de uma linha segura,
+  e só é aceita se um robô consegue terminar a pista inteira (`RollLevels` + `RollBot`).
+- **Pistas variadas:** rampas, quedas, escadas, vãos, pontes estreitas, pedras soltas, pista inclinada, turbo e trampolim.
+- **Obstáculos:** blocos parados e deslizantes, barras giratórias, martelos e muros que sobem e descem.
+- **Raspou!** Passar bem perto de um obstáculo dá pontos extras e câmera lenta.
+- **Pista chefe** a cada 10 fases, mais longa e com prêmio triplo.
+- **Modo sem fim** e desafio diário.
+- **Loja:** 13 temas de pista, 23 bolas e 7 rastros, com desenhos feitos no shader.
+- **Recompensas:** missões diárias, baú de 7 dias, roleta e 20 conquistas.
+- **8 idiomas:** inglês, português, espanhol, francês, alemão, turco, indonésio e hindi.
+- **Anúncios:** banner, intersticial entre partidas e vídeo premiado opcional (continuar, escudo e moedas), com tela de
+  consentimento UMP para GDPR e LGPD.
 
-## APK de teste sem PC
+## Como o código está dividido
 
-Cada `push` na `main` roda o GitHub Actions, que gera o APK com anúncios de teste e publica em
-**Releases → "teste"** (`PrismaRoll-teste.apk`). É só baixar no celular e instalar.
+Tudo em `app/src/main/java/com/farias/prismaroll`:
 
-## Antes de publicar
+| Pasta | Conteúdo |
+|---|---|
+| `game/` | Regras, física e gerador de fases (`Roll.kt`, Kotlin puro, roda sem Android) e a partida em si |
+| `gl/` | Renderização em OpenGL ES 3.0: malhas, shaders, temas e bolas |
+| `ui/` | Telas em Jetpack Compose |
+| `data/` | Progresso, missões e conquistas |
+| `ads/`, `audio/`, `notify/` | AdMob e consentimento, sons e vibração, lembrete diário |
 
-Configure em *Settings → Secrets and variables → Actions*:
+## Compilar
+
+Com Android Studio ou pela linha de comando, com JDK 17:
+
+```bash
+./gradlew assembleDebug
+```
+
+Cada `push` na `main` também gera o APK de teste no GitHub Actions e atualiza a Release `teste`.
+
+## Versão de produção
+
+O AAB assinado para a Play Store é gerado quando estes valores existem em
+*Settings → Secrets and variables → Actions*:
 
 | Secret | Para quê |
 |---|---|
-| `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD` | Assinar o AAB de produção |
+| `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD` | Assinar o AAB |
 | `ADMOB_APP_ID`, `ADMOB_BANNER_ID`, `ADMOB_INTERSTITIAL_ID`, `ADMOB_REWARDED_ID` | IDs reais do AdMob |
+
+O passo a passo da publicação está em [store/PUBLICAR.md](store/PUBLICAR.md).
