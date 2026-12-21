@@ -53,7 +53,7 @@ Play Console → **Criar app**
 **Anúncios:** Sim, meu app contém anúncios.
 
 **Classificação do conteúdo** (questionário IARC)
-- E-mail: eldofarias81@gmail.com · Categoria: **Jogo**
+- E-mail: contato.odle@odle-x.com.br · Categoria: **Jogo**
 - Violência, medo, sexo, linguagem, drogas, apostas/jogos de azar simulados: **Não** em tudo
   (baú, roleta da sorte e prêmio surpresa só dão moedas/skins do jogo; não há aposta, dinheiro nem compra).
 - Interação entre usuários / compartilha localização / compras digitais: **Não**
@@ -86,7 +86,7 @@ Play Console → **Criar app**
 ## 3. Presença na loja
 
 **Categoria:** Jogo → **Casual** · Tags: Casual, Arcade, Ação, 3D, Offline
-**Contato:** e-mail eldofarias81@gmail.com · site **https://eldofarias.github.io** (necessário para o app-ads.txt)
+**Contato:** e-mail contato.odle@odle-x.com.br · site **https://eldofarias.github.io** (necessário para o app-ads.txt)
 
 **Página principal da loja** (idioma padrão pt-BR, depois *Gerenciar traduções → Adicionar tradução própria*
 para en-US, es-ES, fr-FR, de-DE, tr-TR, id, hi-IN):
