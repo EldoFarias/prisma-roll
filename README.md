@@ -1,5 +1,7 @@
 # Prisma Roll
 
+[![Build Android](https://github.com/EldoFarias/prisma-roll/actions/workflows/android.yml/badge.svg)](https://github.com/EldoFarias/prisma-roll/actions/workflows/android.yml) [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-1b2446)](LICENSE) ![Android 7.0 ou superior](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white) ![Kotlin e Jetpack Compose](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white)
+
 ![Prisma Roll: bola rolando por uma pista neon no céu](store/feature-graphic-1024x500.png)
 
 Jogo casual 3D para Android. A bola rola sozinha por uma pista flutuando no céu: deslize o dedo para os lados,
